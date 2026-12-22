@@ -96,7 +96,7 @@ func getInfoString(_isSelected:bool = false) -> String:
 		else:
 			text += character.getName()+". "
 	text += "Anger: "+str(Util.roundF(anger*100))+"% "
-	text += "Arousal: "+str(Util.roundF(getArousal()*100))+"% "
+	text += "Excitação: "+str(Util.roundF(getArousal()*100))+"% "
 	
 	return text
 

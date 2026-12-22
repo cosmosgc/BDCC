@@ -25,8 +25,8 @@ func getInfoString(_isSelected:bool = false) -> String:
 			text += character.getName()+". "
 	text += "Resistance: "+str(Util.roundF(resistance*100))+"% "
 	text += "Fear: "+str(Util.roundF(fear*100))+"% "
-	text += "Arousal: "+str(Util.roundF(getArousal()*100))+"% "
-	text += "Consciousness: "+str(Util.roundF(getConsciousness()*100))+"% "
+	text += "Excitação: "+str(Util.roundF(getArousal()*100))+"% "
+	text += "Consciência: "+str(Util.roundF(getConsciousness()*100))+"% "
 	
 	return text
 

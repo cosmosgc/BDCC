@@ -118,7 +118,7 @@ margin_bottom = 121.0
 margin_right = 624.0
 margin_bottom = 14.0
 mouse_filter = 1
-text = "Select a perk on the left"
+text = "Selecione uma vantagem à esquerda"
 
 [node name="MarginContainer" type="MarginContainer" parent="ScrollContainer/VBoxContainer/HBoxContainer/PanelContainer2/VBoxContainer"]
 margin_top = 18.0
@@ -132,8 +132,8 @@ margin_right = 624.0
 margin_bottom = 42.0
 mouse_filter = 1
 bbcode_enabled = true
-bbcode_text = "Description will be shown here"
-text = "Description will be shown here"
+bbcode_text = "A descrição aparecerá aqui"
+text = "A descrição aparecerá aqui"
 fit_content_height = true
 
 [node name="MarginContainer2" type="MarginContainer" parent="ScrollContainer/VBoxContainer/HBoxContainer/PanelContainer2/VBoxContainer"]
@@ -148,8 +148,8 @@ margin_right = 624.0
 margin_bottom = 70.0
 mouse_filter = 1
 bbcode_enabled = true
-bbcode_text = "Requirements will be shown here"
-text = "Requirements will be shown here"
+bbcode_text = "Os requisitos aparecerão aqui"
+text = "Os requisitos aparecerão aqui"
 fit_content_height = true
 
 [node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/VBoxContainer/HBoxContainer/PanelContainer2/VBoxContainer"]
@@ -162,7 +162,7 @@ rect_min_size = Vector2( 0, 40 )
 margin_right = 310.0
 margin_bottom = 40.0
 size_flags_horizontal = 3
-text = "Learn"
+text = "Aprender"
 
 [node name="TogglePerkButton" type="Button" parent="ScrollContainer/VBoxContainer/HBoxContainer/PanelContainer2/VBoxContainer/HBoxContainer"]
 margin_left = 314.0

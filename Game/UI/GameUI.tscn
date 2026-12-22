@@ -145,7 +145,7 @@ __meta__ = {
 unique_name_in_owner = true
 margin_right = 116.0
 margin_bottom = 26.0
-hint_tooltip = "Quick save (F5)"
+hint_tooltip = "Salvamento rápido (F5)"
 size_flags_horizontal = 3
 shortcut_in_tooltip = false
 shortcut = SubResource( 16 )
@@ -156,7 +156,7 @@ unique_name_in_owner = true
 margin_left = 120.0
 margin_right = 236.0
 margin_bottom = 26.0
-hint_tooltip = "Quick load (F9)"
+hint_tooltip = "Carregamento rápido (F9)"
 size_flags_horizontal = 3
 shortcut_in_tooltip = false
 shortcut = SubResource( 18 )
@@ -178,7 +178,7 @@ hint_tooltip = "Spend the stat points and look at your skills (X)"
 size_flags_horizontal = 3
 shortcut_in_tooltip = false
 shortcut = SubResource( 10 )
-text = "Skills"
+text = "Habilidades"
 
 [node name="MenuButton" type="Button" parent="MainLayout/LeftPanel/Margin/VBox/HBoxContainer3"]
 unique_name_in_owner = true
@@ -209,10 +209,10 @@ margin_bottom = 696.0
 unique_name_in_owner = true
 margin_right = 236.0
 margin_bottom = 26.0
-hint_tooltip = "Rollback the game's state back"
+hint_tooltip = "Reverter the game's state back"
 size_flags_horizontal = 3
 shortcut_in_tooltip = false
-text = "Rollback"
+text = "Reverter"
 
 [node name="HSplitContainer" type="HSplitContainer" parent="MainLayout"]
 margin_left = 264.0
@@ -248,14 +248,14 @@ unique_name_in_owner = true
 margin_left = 4.0
 margin_right = 146.0
 margin_bottom = 30.0
-text = "Show original"
+text = "Mostrar original"
 
 [node name="ManualTranslateButton" type="Button" parent="MainLayout/MainScreenBoxContainer/Panel/TranslateBox"]
 unique_name_in_owner = true
 margin_left = 150.0
 margin_right = 242.0
 margin_bottom = 30.0
-text = "Translate"
+text = "Traduzir"
 
 [node name="SexToySmallPanel" parent="MainLayout/MainScreenBoxContainer/Panel" instance=ExtResource( 7 )]
 margin_left = 246.0
@@ -431,7 +431,7 @@ columns = 5
 margin_right = 75.0
 margin_bottom = 26.0
 size_flags_horizontal = 3
-text = "Close"
+text = "Fechar"
 
 [node name="DebugPanel" parent="MainLayout" instance=ExtResource( 16 )]
 unique_name_in_owner = true
@@ -493,7 +493,7 @@ margin_top = 18.8284
 margin_right = 78.0
 margin_bottom = 44.8284
 rect_min_size = Vector2( 100, 40 )
-text = "Close"
+text = "Fechar"
 
 [node name="FullArtLabel" type="Label" parent="FullArtworkRect"]
 unique_name_in_owner = true

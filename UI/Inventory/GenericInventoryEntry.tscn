@@ -99,6 +99,6 @@ margin_bottom = 720.0
 [node name="InteractButton" type="Button" parent="HBoxContainer/HBoxContainer/InteractButtonsList"]
 margin_right = 37.0
 margin_bottom = 720.0
-text = "Use"
+text = "Usar"
 
 [connection signal="pressed" from="HBoxContainer/Control/SelectButton" to="." method="_on_SelectButton_pressed"]

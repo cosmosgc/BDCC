@@ -72,7 +72,7 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 253.0
 margin_bottom = 20.0
-text = "Close"
+text = "Fechar"
 myShortcutKey = "1"
 
 [node name="ModsFolderButton" parent="VBoxContainer/GridContainer" instance=ExtResource( 3 )]
@@ -81,7 +81,7 @@ anchor_bottom = 0.0
 margin_left = 257.0
 margin_right = 510.0
 margin_bottom = 20.0
-text = "Open mods folder"
+text = "Abrir pasta de mods"
 myTooltipDesc = "Show the mods folder"
 myShortcutKey = "2"
 
@@ -91,7 +91,7 @@ anchor_bottom = 0.0
 margin_left = 514.0
 margin_right = 767.0
 margin_bottom = 20.0
-text = "Import mod"
+text = "Importar mod"
 myShortcutKey = "3"
 
 [node name="RemoveModsButton" parent="VBoxContainer/GridContainer" instance=ExtResource( 3 )]
@@ -100,7 +100,7 @@ anchor_bottom = 0.0
 margin_left = 771.0
 margin_right = 1024.0
 margin_bottom = 20.0
-text = "Delete ALL mods"
+text = "Excluir TODOS os mods"
 myTooltipDesc = "(HTML version) delete all mods"
 myShortcutKey = "4"
 
@@ -110,7 +110,7 @@ anchor_bottom = 0.0
 margin_left = 1028.0
 margin_right = 1280.0
 margin_bottom = 20.0
-text = "Modding wiki"
+text = "Wiki de modding"
 myShortcutKey = "5"
 
 [node name="SkinsFolderButton" parent="VBoxContainer/GridContainer" instance=ExtResource( 3 )]

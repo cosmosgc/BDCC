@@ -109,9 +109,20 @@ func onVisChanged():
 	playerPanel.setPCViewportVis(visible)
 	#print("Visibility changed: "+str(visible))
 	
+var sourceTranslationChunks:Array = []
+var sourceOriginalOutput:String = ""
+var sourceTranslationLanguage:String = ""
+
 func say(text: String):
-	#textOutput.append_bbcode(gameParser.executeString(sayParser.processString(text)))
-	textOutput.bbcode_text += gameParser.executeString(sayParser.processString(text))
+	var rendered:String = gameParser.executeString(sayParser.processString(text))
+	var cached = AutoTranslation.lookupCachedSource(text) if AutoTranslation.shouldTranslate() else null
+	var translated = null
+	if(cached != null):
+		translated = gameParser.executeString(sayParser.processString(str(cached)))
+	sourceTranslationChunks.append([text, rendered, translated])
+	sourceOriginalOutput += rendered
+	sourceTranslationLanguage = AutoTranslation.getTargetLanguage()
+	textOutput.bbcode_text += rendered
 
 func addImage(_image:Image):
 	#var _ok = image.save_png("user://temp_image.png")
@@ -120,6 +131,11 @@ func addImage(_image:Image):
 	pass
 
 func clearText():
+	currentTranslationTask += 1 # Discard asynchronous results from the previous screen.
+	sourceTranslationChunks.clear()
+	sourceOriginalOutput = ""
+	savedOriginalUIState.clear()
+	savedTranslatedUIState.clear()
 	#textOutput.scroll_to_line(1)
 	scrollPanel.set_v_scroll(0)
 	textOutput.bbcode_text = ""
@@ -443,6 +459,12 @@ func _on_LoadButton_pressed():
 	
 func trimLineEndings():
 	textOutput.bbcode_text = textOutput.bbcode_text.trim_suffix("\n")
+	if(sourceOriginalOutput.ends_with("\n") && !sourceTranslationChunks.empty()):
+		sourceOriginalOutput = sourceOriginalOutput.trim_suffix("\n")
+		var lastChunk:Array = sourceTranslationChunks.back()
+		lastChunk[1] = str(lastChunk[1]).trim_suffix("\n")
+		if(lastChunk[2] != null):
+			lastChunk[2] = str(lastChunk[2]).trim_suffix("\n")
 
 func onTimePassed(_secondsPassed):
 	mapAndTimePanel.onTimePassed(_secondsPassed)
@@ -475,7 +497,7 @@ func getCurrentLocationName():
 
 
 func _on_SkillsButton_pressed():
-	skillsButton.text = "Skills"
+	skillsButton.text = "Habilidades"
 	if(!skillsScreen.visible):
 		hideAllScreens()
 		skillsScreen.visible = true
@@ -594,6 +616,18 @@ onready var translateStatusLabel = $"%TranslateStatusLabel"
 onready var showOriginalCheckbox = $"%ShowOriginalCheckbox"
 onready var manualTranslateButton = $"%ManualTranslateButton"
 func translateText(manualButton = false):
+	var textsToIndex:Dictionary = {}
+	textsToIndex["text"] = textOutput.bbcode_text
+	for chunkIndex in range(sourceTranslationChunks.size()):
+		textsToIndex["source_"+str(chunkIndex)] = str(sourceTranslationChunks[chunkIndex][0]).strip_edges()
+	for optionID in options:
+		textsToIndex[str(optionID)+"_text"] = options[optionID][1]
+		textsToIndex[str(optionID)+"_desc"] = options[optionID][2]
+	for optionID in extraOptions:
+		textsToIndex[str(optionID)+"_text_extra"] = extraOptions[optionID][1]
+		textsToIndex[str(optionID)+"_desc_extra"] = extraOptions[optionID][2]
+	AutoTranslation.indexDict(textsToIndex)
+
 	if(AutoTranslation.shouldTranslate()):
 		showOriginalCheckbox.disabled = true
 		if(!manualButton && AutoTranslation.shouldHaveManualTranslateButton()):
@@ -622,7 +656,16 @@ func translateText(manualButton = false):
 		#if(buttonsTexts.size() > 0):
 		#	toTranslate += "\n"+Util.join(buttonsTexts, "\n")
 		
-		toTranslateFinal["text"] = toTranslate
+		var useSourceChunks:bool = AutoTranslation.shouldKeepBBTags && sourceTranslationLanguage == AutoTranslation.getTargetLanguage() && sourceOriginalOutput == textOutput.bbcode_text && !sourceTranslationChunks.empty()
+		var preparedChunks:Array = []
+		if(useSourceChunks):
+			for chunkIndex in range(sourceTranslationChunks.size()):
+				var chunk:Array = sourceTranslationChunks[chunkIndex]
+				preparedChunks.append(chunk[2] if chunk[2] != null else chunk[1])
+				if(chunk[2] == null && !str(chunk[1]).strip_edges().empty()):
+					toTranslateFinal["chunk_"+str(chunkIndex)] = chunk[1]
+		else:
+			toTranslateFinal["text"] = toTranslate
 		
 		var result = AutoTranslation.translateDict(toTranslateFinal)
 	
@@ -636,6 +679,10 @@ func translateText(manualButton = false):
 			translateStatusLabel.text = "Failed to translate"
 		else:
 			var theText:String = result["text"] if result.has("text") else textOutput.bbcode_text
+			if(useSourceChunks):
+				theText = ""
+				for chunkIndex in range(preparedChunks.size()):
+					theText += str(result.get("chunk_"+str(chunkIndex), preparedChunks[chunkIndex]))
 			
 			for optionID in options:
 				options[optionID][1] = result.get(str(optionID)+"_text", options[optionID][1])

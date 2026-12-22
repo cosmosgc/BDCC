@@ -36,12 +36,12 @@ margin_top = 24.0
 margin_right = 1268.0
 margin_bottom = 69.0
 bbcode_enabled = true
-bbcode_text = "Automatic text translator. Requires access to internet.
+bbcode_text = "Tradutor automático de texto. Requer acesso à internet.
 
-This is a very experimental feature, expect things not to work properly."
-text = "Automatic text translator. Requires access to internet.
+Este é um recurso muito experimental; espere que algumas coisas não funcionem corretamente."
+text = "Tradutor automático de texto. Requer acesso à internet.
 
-This is a very experimental feature, expect things not to work properly."
+Este é um recurso muito experimental; espere que algumas coisas não funcionem corretamente."
 fit_content_height = true
 
 [node name="HSeparator" type="HSeparator" parent="VBoxContainer/ScrollContainer/VBoxContainer"]
@@ -59,7 +59,7 @@ margin_top = 5.0
 margin_right = 632.0
 margin_bottom = 19.0
 size_flags_horizontal = 3
-text = "Enable automatic text translation"
+text = "Ativar tradução automática de texto"
 
 [node name="EnableTranslationBox" type="CheckBox" parent="VBoxContainer/ScrollContainer/VBoxContainer/HBoxContainer"]
 margin_left = 636.0
@@ -77,7 +77,7 @@ margin_top = 143.0
 margin_right = 632.0
 margin_bottom = 157.0
 size_flags_horizontal = 3
-text = "Language (The fonts don't support every language)"
+text = "Idioma (as fontes não oferecem suporte a todos os idiomas)"
 
 [node name="LanguageList" type="ItemList" parent="VBoxContainer/ScrollContainer/VBoxContainer/HBoxContainer2"]
 margin_left = 636.0
@@ -96,7 +96,7 @@ margin_top = 5.0
 margin_right = 632.0
 margin_bottom = 19.0
 size_flags_horizontal = 3
-text = "Manual \"Translate\" button"
+text = "Botão manual de \"Traduzir\""
 
 [node name="EnableManualTranslateButton" type="CheckBox" parent="VBoxContainer/ScrollContainer/VBoxContainer/HBoxContainer3"]
 margin_left = 636.0
@@ -114,7 +114,7 @@ margin_top = 5.0
 margin_right = 632.0
 margin_bottom = 19.0
 size_flags_horizontal = 3
-text = "Translate buttons and their descriptions"
+text = "Traduzir botões e suas descrições"
 
 [node name="TranslateButtonsButton" type="CheckBox" parent="VBoxContainer/ScrollContainer/VBoxContainer/HBoxContainer4"]
 margin_left = 636.0
@@ -132,7 +132,7 @@ margin_top = 5.0
 margin_right = 632.0
 margin_bottom = 19.0
 size_flags_horizontal = 3
-text = "Try to keep formatting"
+text = "Tentar manter a formatação"
 
 [node name="KeepBBTagCheckbox" type="CheckBox" parent="VBoxContainer/ScrollContainer/VBoxContainer/HBoxContainer5"]
 margin_left = 636.0
@@ -150,7 +150,7 @@ margin_top = 78.0
 margin_right = 632.0
 margin_bottom = 92.0
 size_flags_horizontal = 3
-text = "Translator order"
+text = "Ordem dos tradutores"
 
 [node name="TranslatorsList" parent="VBoxContainer/ScrollContainer/VBoxContainer/HBoxContainer6" instance=ExtResource( 2 )]
 anchor_right = 0.0
@@ -174,7 +174,7 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 256.0
 margin_bottom = 20.0
-text = "Save"
+text = "Salvar"
 myShortcutKey = "1"
 
 [connection signal="toggled" from="VBoxContainer/ScrollContainer/VBoxContainer/HBoxContainer/EnableTranslationBox" to="." method="_on_EnableTranslationBox_toggled"]

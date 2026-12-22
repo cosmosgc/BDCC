@@ -108,7 +108,7 @@ margin_bottom = 584.0
 margin_left = 8.0
 margin_right = 45.0
 margin_bottom = 584.0
-text = "Use"
+text = "Usar"
 
 [node name="MarginContainer" type="MarginContainer" parent="VBoxContainer"]
 margin_top = 588.0

@@ -90,7 +90,7 @@ text = "Clear flag (set to null)"
 margin_left = 357.0
 margin_right = 411.0
 margin_bottom = 20.0
-text = "Cancel"
+text = "Cancelar"
 
 [connection signal="pressed" from="VBoxContainer/HBoxContainer/ChangeFlagButton" to="." method="_on_ChangeFlagButton_pressed"]
 [connection signal="pressed" from="VBoxContainer/HBoxContainer/ClearFlag" to="." method="_on_ClearFlag_pressed"]

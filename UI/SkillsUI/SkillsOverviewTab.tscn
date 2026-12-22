@@ -23,7 +23,7 @@ size_flags_vertical = 3
 margin_right = 1280.0
 margin_bottom = 14.0
 mouse_filter = 1
-text = "Your learned skills are displayed here"
+text = "Suas habilidades aprendidas são exibidas aqui"
 
 [node name="SkillsContainer" type="VBoxContainer" parent="ScrollContainer/VBoxContainer"]
 margin_top = 18.0
@@ -46,7 +46,7 @@ text = "You have X base perks"
 margin_left = 146.0
 margin_right = 261.0
 margin_bottom = 20.0
-text = "View base perks"
+text = "Ver vantagens básicas"
 
 [connection signal="visibility_changed" from="." to="." method="_on_SkillsOverviewTab_visibility_changed"]
 [connection signal="pressed" from="ScrollContainer/VBoxContainer/BasePerksInfo/BasePerksButton" to="." method="_on_BasePerksButton_pressed"]

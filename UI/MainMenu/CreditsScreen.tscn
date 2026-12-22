@@ -48,8 +48,8 @@ margin_top = 24.0
 margin_right = 1268.0
 margin_bottom = 45.0
 bbcode_enabled = true
-bbcode_text = "Credits"
-text = "Credits"
+bbcode_text = "Créditos"
+text = "Créditos"
 fit_content_height = true
 
 [node name="HSeparator" type="HSeparator" parent="VBoxContainer/ScrollContainer/ScrollVBox"]
@@ -166,8 +166,8 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 256.0
 margin_bottom = 26.0
-text = "Close"
-myTooltipDesc = "Close this screen"
+text = "Fechar"
+myTooltipDesc = "Fechar this screen"
 myShortcutKey = "1"
 
 [node name="SupportRahiButton" parent="VBoxContainer/GridContainer" instance=ExtResource( 5 )]

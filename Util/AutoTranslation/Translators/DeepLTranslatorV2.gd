@@ -29,6 +29,7 @@ const deeplLangCode = {
 	"nl": "NL",
 	"pl": "PL",
 	"pt": "PT",
+	"pt-BR": "PT-BR",
 	"ro": "RO",
 	"ru": "RU",
 	"sk": "SK",

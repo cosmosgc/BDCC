@@ -45,10 +45,10 @@ margin_top = 24.0
 margin_right = 1280.0
 margin_bottom = 87.0
 bbcode_enabled = true
-bbcode_text = "Here you can load your previous game
-Keep in mind that during the early development save structure might change a lot and so your previous saves might not work anymore, sorry. Your best bet would be saving inside your cell when you wanna switch versions"
-text = "Here you can load your previous game
-Keep in mind that during the early development save structure might change a lot and so your previous saves might not work anymore, sorry. Your best bet would be saving inside your cell when you wanna switch versions"
+bbcode_text = "Aqui você pode carregar seu jogo anterior
+Tenha em mente que, durante o desenvolvimento inicial, a estrutura dos salvamentos pode mudar bastante e seus salvamentos antigos talvez não funcionem mais. O melhor é salvar dentro da sua cela quando quiser trocar de versão."
+text = "Aqui você pode carregar seu jogo anterior
+Tenha em mente que, durante o desenvolvimento inicial, a estrutura dos salvamentos pode mudar bastante e seus salvamentos antigos talvez não funcionem mais. O melhor é salvar dentro da sua cela quando quiser trocar de versão."
 fit_content_height = true
 
 [node name="HSeparator" type="HSeparator" parent="VBoxContainer/ScrollContainer/ScrollVBox"]
@@ -81,7 +81,7 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 254.0
 margin_bottom = 26.0
-text = "Close"
+text = "Fechar"
 myShortcutKey = "1"
 
 [node name="DeleteButton" parent="VBoxContainer/GridContainer" instance=ExtResource( 4 )]
@@ -90,7 +90,7 @@ anchor_bottom = 0.0
 margin_left = 258.0
 margin_right = 512.0
 margin_bottom = 26.0
-text = "Delete Save"
+text = "Excluir salvamento"
 myShortcutKey = "2"
 
 [node name="ImportButton" parent="VBoxContainer/GridContainer" instance=ExtResource( 4 )]
@@ -99,7 +99,7 @@ anchor_bottom = 0.0
 margin_left = 516.0
 margin_right = 770.0
 margin_bottom = 26.0
-text = "Import Save"
+text = "Importar salvamento"
 myShortcutKey = "3"
 
 [node name="SavesButton" parent="VBoxContainer/GridContainer" instance=ExtResource( 4 )]
@@ -108,7 +108,7 @@ anchor_bottom = 0.0
 margin_left = 774.0
 margin_right = 1027.0
 margin_bottom = 26.0
-text = "Saves folder"
+text = "Pasta de salvamentos"
 myShortcutKey = "4"
 
 [node name="ExportSaveDialog" type="FileDialog" parent="."]
@@ -120,10 +120,10 @@ margin_left = -300.0
 margin_top = -200.0
 margin_right = 300.0
 margin_bottom = 200.0
-window_title = "Export Save"
+window_title = "Exportar salvamento"
 resizable = true
 access = 2
-filters = PoolStringArray( "*.save ; Save file" )
+filters = PoolStringArray( "*.save ; Arquivo de salvamento" )
 
 [node name="ImportSaveDialog" type="FileDialog" parent="."]
 anchor_left = 0.5
@@ -138,7 +138,7 @@ window_title = "Open a File"
 resizable = true
 mode = 0
 access = 2
-filters = PoolStringArray( "*.save ; Save file" )
+filters = PoolStringArray( "*.save ; Arquivo de salvamento" )
 
 [node name="SaveExportedAlert" type="AcceptDialog" parent="."]
 anchor_left = 0.5
@@ -149,7 +149,7 @@ margin_left = -250.0
 margin_top = -59.5
 margin_right = 250.0
 margin_bottom = 59.5
-window_title = "Save exported"
+window_title = "Exportação de salvamentoed"
 dialog_text = "Your save was exported to:"
 
 [node name="ExportTextPanelContainer" type="PanelContainer" parent="."]
@@ -182,26 +182,26 @@ margin_bottom = 117.0
 [node name="Label" type="Label" parent="ExportTextPanelContainer/Control/PanelContainer/VBoxContainer"]
 margin_right = 324.0
 margin_bottom = 20.0
-text = "Save export"
+text = "Exportação de salvamento"
 align = 1
 
 [node name="DoExportAsFileButton" type="Button" parent="ExportTextPanelContainer/Control/PanelContainer/VBoxContainer"]
 margin_top = 24.0
 margin_right = 324.0
 margin_bottom = 50.0
-text = "Export as file"
+text = "Exportar como arquivo"
 
 [node name="DoExportToClipboardButton" type="Button" parent="ExportTextPanelContainer/Control/PanelContainer/VBoxContainer"]
 margin_top = 54.0
 margin_right = 324.0
 margin_bottom = 80.0
-text = "Export to clipboard"
+text = "Exportar para a área de transferência"
 
 [node name="DoCloseExportTextButton" type="Button" parent="ExportTextPanelContainer/Control/PanelContainer/VBoxContainer"]
 margin_top = 84.0
 margin_right = 324.0
 margin_bottom = 110.0
-text = "Cancel"
+text = "Cancelar"
 
 [node name="ImportSavePanelContainer" type="PanelContainer" parent="."]
 unique_name_in_owner = true
@@ -233,26 +233,26 @@ margin_bottom = 117.0
 unique_name_in_owner = true
 margin_right = 324.0
 margin_bottom = 20.0
-text = "Save import"
+text = "Salvar import"
 align = 1
 
 [node name="DoImportFromFileButton" type="Button" parent="ImportSavePanelContainer/Control/PanelContainer/VBoxContainer"]
 margin_top = 24.0
 margin_right = 324.0
 margin_bottom = 50.0
-text = "Import from file"
+text = "Importar de arquivo"
 
 [node name="DoImportFromClipboardButton" type="Button" parent="ImportSavePanelContainer/Control/PanelContainer/VBoxContainer"]
 margin_top = 54.0
 margin_right = 324.0
 margin_bottom = 80.0
-text = "Import from clipboard"
+text = "Importar da área de transferência"
 
 [node name="DoCloseImportTextButton" type="Button" parent="ImportSavePanelContainer/Control/PanelContainer/VBoxContainer"]
 margin_top = 84.0
 margin_right = 324.0
 margin_bottom = 110.0
-text = "Cancel"
+text = "Cancelar"
 
 [connection signal="visibility_changed" from="." to="." method="_on_LoadGameScreen_visibility_changed"]
 [connection signal="pressedActually" from="VBoxContainer/GridContainer/CloseButton" to="." method="_on_CloseButton_pressed"]

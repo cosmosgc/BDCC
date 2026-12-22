@@ -44,28 +44,28 @@ custom_constants/separation = 20
 unique_name_in_owner = true
 margin_right = 135.0
 margin_bottom = 26.0
-text = "Resume"
+text = "Continuar"
 
 [node name="SaveGameButton" type="Button" parent="MainMenu/MainMenuCenter/VBoxContainer"]
 unique_name_in_owner = true
 margin_top = 46.0
 margin_right = 135.0
 margin_bottom = 72.0
-text = "Save Game"
+text = "Salvar jogo"
 
 [node name="LoadGameButton" type="Button" parent="MainMenu/MainMenuCenter/VBoxContainer"]
 unique_name_in_owner = true
 margin_top = 92.0
 margin_right = 135.0
 margin_bottom = 118.0
-text = "Load Game"
+text = "Load Jogo"
 
 [node name="DatapacksButton" type="Button" parent="MainMenu/MainMenuCenter/VBoxContainer"]
 unique_name_in_owner = true
 margin_top = 138.0
 margin_right = 135.0
 margin_bottom = 164.0
-text = "Datapacks"
+text = "Pacotes de dados"
 
 [node name="ContentBoardButton" type="Button" parent="MainMenu/MainMenuCenter/VBoxContainer"]
 unique_name_in_owner = true

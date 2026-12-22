@@ -128,7 +128,7 @@ margin_right = 65.0
 margin_bottom = 20.0
 custom_colors/font_color = Color( 0, 1, 0, 1 )
 custom_fonts/font = ExtResource( 4 )
-text = "Completed!"
+text = "Concluído!"
 
 [node name="PressButton" type="TextureButton" parent="."]
 margin_left = 12.0

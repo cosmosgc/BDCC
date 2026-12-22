@@ -98,6 +98,7 @@ const langs = {
 	'fa': 'Persian',
 	'pl': 'Polish',
 	'pt': 'Portuguese',
+	'pt-BR': 'Portuguese (Brazil)',
 	'pa': 'Punjabi',
 	'qu': 'Quechua',
 	'ro': 'Romanian',

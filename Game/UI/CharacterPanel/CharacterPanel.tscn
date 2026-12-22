@@ -51,7 +51,7 @@ script = ExtResource( 2 )
 margin_right = 1280.0
 margin_bottom = 28.0
 custom_fonts/font = SubResource( 7 )
-text = "Character name"
+text = "Nome do personagem"
 autowrap = true
 
 [node name="LevelBar" parent="." instance=ExtResource( 4 )]

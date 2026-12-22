@@ -45,7 +45,7 @@ margin_top = 9.0
 margin_right = 1280.0
 margin_bottom = 48.0
 custom_fonts/font = SubResource( 1 )
-text = "Mod Browser"
+text = "Navegador de mods"
 align = 1
 
 [node name="CloseButton" type="Button" parent="VBoxContainer/Label"]
@@ -55,7 +55,7 @@ margin_left = 15.0
 margin_top = -23.5
 margin_right = 136.0
 margin_bottom = 21.5
-text = "Close"
+text = "Fechar"
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
 margin_top = 52.0
@@ -81,7 +81,7 @@ size_flags_vertical = 3
 [node name="Label" type="Label" parent="VBoxContainer/HBoxContainer/PanelContainer/VBoxContainer"]
 margin_right = 411.0
 margin_bottom = 14.0
-text = "All available mods"
+text = "Todos os mods disponíveis"
 align = 1
 
 [node name="HFlowContainer" type="HFlowContainer" parent="VBoxContainer/HBoxContainer/PanelContainer/VBoxContainer"]
@@ -112,7 +112,7 @@ margin_right = 411.0
 margin_bottom = 68.0
 max_length = 256
 clear_button_enabled = true
-placeholder_text = "Search Mod..."
+placeholder_text = "Pesquisar mod..."
 
 [node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/HBoxContainer/PanelContainer/VBoxContainer"]
 margin_top = 72.0
@@ -224,7 +224,7 @@ margin_left = 64.0
 margin_right = 172.0
 margin_bottom = 40.0
 rect_min_size = Vector2( 0, 40 )
-text = "Download mod"
+text = "Baixar mod"
 
 [node name="DownloadModAndReqsButton" type="Button" parent="VBoxContainer/HBoxContainer/VBoxContainer/PanelContainer2/VBoxContainer/HFlowContainer"]
 unique_name_in_owner = true
@@ -232,7 +232,7 @@ margin_left = 176.0
 margin_right = 390.0
 margin_bottom = 40.0
 rect_min_size = Vector2( 0, 40 )
-text = "Download mod + dependencies"
+text = "Baixar mod + dependências"
 
 [node name="FavButton" type="Button" parent="VBoxContainer/HBoxContainer/VBoxContainer/PanelContainer2/VBoxContainer/HFlowContainer"]
 unique_name_in_owner = true
@@ -267,7 +267,7 @@ margin_left = 7.0
 margin_top = 68.0
 margin_right = 830.0
 margin_bottom = 82.0
-text = "Loading preview image.."
+text = "Carregando imagem de prévia..."
 align = 1
 
 [node name="PreviewTextureRect" type="TextureRect" parent="VBoxContainer/HBoxContainer/VBoxContainer/PanelContainer2/VBoxContainer/ScrollContainer/VBoxContainer"]
@@ -396,19 +396,19 @@ margin_bottom = 189.0
 margin_right = 100.0
 margin_bottom = 50.0
 rect_min_size = Vector2( 100, 50 )
-text = "Download!"
+text = "Baixar!"
 
 [node name="DownloadNoDeleteButton" type="Button" parent="DownloadModsWarningPanelContainer/MarginContainer/PanelContainer/VBoxContainer/HBoxContainer"]
 margin_left = 104.0
 margin_right = 287.0
 margin_bottom = 50.0
-text = "Download (Keep old mods)"
+text = "Baixar (manter mods antigos)"
 
 [node name="DownloadCancelButton" type="Button" parent="DownloadModsWarningPanelContainer/MarginContainer/PanelContainer/VBoxContainer/HBoxContainer"]
 margin_left = 291.0
 margin_right = 345.0
 margin_bottom = 50.0
-text = "Cancel"
+text = "Cancelar"
 
 [connection signal="visibility_changed" from="." to="." method="_on_ModBrowser_visibility_changed"]
 [connection signal="request_completed" from="HTTPRequest" to="." method="_on_HTTPRequest_request_completed"]

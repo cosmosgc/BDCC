@@ -14,18 +14,18 @@ static func getName(type) -> String:
 	if(type == Physical):
 		return "Physical"
 	if(type == Lust):
-		return "Lust"
+		return "Luxúria"
 	if(type == Stamina):
-		return "Stamina"
+		return "Vigor"
 	return "Error"
 
 static func getBattleName(type) -> String:
 	if(type == Physical):
 		return "pain"
 	if(type == Lust):
-		return "lust"
+		return "luxúria"
 	if(type == Stamina):
-		return "stamina damage"
+		return "dano de vigor"
 	return "error bad"
 
 static func getColor(type) -> Color:

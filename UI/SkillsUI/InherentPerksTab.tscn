@@ -108,7 +108,7 @@ margin_bottom = 82.0
 margin_right = 624.0
 margin_bottom = 14.0
 mouse_filter = 1
-text = "Select a perk on the left"
+text = "Selecione uma vantagem à esquerda"
 
 [node name="MarginContainer" type="MarginContainer" parent="ScrollContainer/VBoxContainer/HBoxContainer/PanelContainer2/VBoxContainer"]
 margin_top = 18.0
@@ -122,8 +122,8 @@ margin_right = 624.0
 margin_bottom = 42.0
 mouse_filter = 1
 bbcode_enabled = true
-bbcode_text = "Description will be shown here"
-text = "Description will be shown here"
+bbcode_text = "A descrição aparecerá aqui"
+text = "A descrição aparecerá aqui"
 fit_content_height = true
 
 [node name="MarginContainer2" type="MarginContainer" parent="ScrollContainer/VBoxContainer/HBoxContainer/PanelContainer2/VBoxContainer"]

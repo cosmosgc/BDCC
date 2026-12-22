@@ -26,7 +26,7 @@ margin_bottom = 20.0
 [node name="CloseButton" type="Button" parent="PanelContainer/HBoxContainer"]
 margin_right = 101.0
 margin_bottom = 20.0
-text = "Close console"
+text = "Fechar console"
 
 [node name="ClearButton" type="Button" parent="PanelContainer/HBoxContainer"]
 margin_left = 105.0
@@ -63,7 +63,7 @@ selection_enabled = true
 margin_top = 369.0
 margin_right = 1280.0
 margin_bottom = 393.0
-placeholder_text = "Enter console commands here"
+placeholder_text = "Digite comandos do console aqui"
 caret_blink = true
 caret_blink_speed = 0.5
 
@@ -75,8 +75,8 @@ focus_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 bbcode_enabled = true
-bbcode_text = "Commands:"
-text = "Commands:"
+bbcode_text = "Comandos:"
+text = "Comandos:"
 selection_enabled = true
 
 [connection signal="visibility_changed" from="." to="." method="_on_DebugConsole_visibility_changed"]

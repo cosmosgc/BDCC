@@ -60,6 +60,7 @@ const yandexLangCode = {
 	"fa": "fa",
 	"pl": "pl",
 	"pt": "pt",
+	"pt-BR": "pt",
 	"pa": "pa",
 	"ro": "ro",
 	"ru": "ru",

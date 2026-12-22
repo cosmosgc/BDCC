@@ -122,17 +122,17 @@ __meta__ = {
 [node name="SaveButton" type="Button" parent="MainHBox/Panel2/MarginContainer/VBoxContainer/HBoxContainer2"]
 margin_right = 116.0
 margin_bottom = 26.0
-hint_tooltip = "Save the game"
+hint_tooltip = "Salvar o jogo"
 size_flags_horizontal = 3
-text = "Quick save"
+text = "Salvamento rápido"
 
 [node name="LoadButton" type="Button" parent="MainHBox/Panel2/MarginContainer/VBoxContainer/HBoxContainer2"]
 margin_left = 120.0
 margin_right = 236.0
 margin_bottom = 26.0
-hint_tooltip = "Load the saved game"
+hint_tooltip = "Carregar o jogo salvo"
 size_flags_horizontal = 3
-text = "Quick load"
+text = "Carregamento rápido"
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MainHBox/Panel2/MarginContainer/VBoxContainer"]
 visible = false
@@ -143,7 +143,7 @@ margin_bottom = 696.0
 [node name="PrevPageButton" type="Button" parent="MainHBox/Panel2/MarginContainer/VBoxContainer/HBoxContainer"]
 margin_right = 116.0
 margin_bottom = 26.0
-hint_tooltip = "Flip to the previous page of options"
+hint_tooltip = "Ir para a página anterior de opções"
 size_flags_horizontal = 3
 disabled = true
 text = "<- Page"
@@ -155,7 +155,7 @@ __meta__ = {
 margin_left = 120.0
 margin_right = 236.0
 margin_bottom = 26.0
-hint_tooltip = "Flip to the next page of options"
+hint_tooltip = "Ir para a próxima página de opções"
 size_flags_horizontal = 3
 disabled = true
 text = "Page ->"
@@ -210,7 +210,7 @@ margin_top = 160.0
 margin_right = 754.0
 margin_bottom = 199.0
 custom_fonts/font = SubResource( 3 )
-text = "Broken Dreams Correctional Center"
+text = "Centro Correcional Broken Dreams"
 align = 1
 autowrap = true
 
@@ -219,8 +219,8 @@ margin_top = 209.0
 margin_right = 754.0
 margin_bottom = 230.0
 bbcode_enabled = true
-bbcode_text = "[center]An erotic text-based rpg about being a prisoner in a space prison.[/center]"
-text = "An erotic text-based rpg about being a prisoner in a space prison."
+bbcode_text = "[center]Um RPG erótico baseado em texto sobre ser prisioneiro em uma prisão espacial.[/center]"
+text = "Um RPG erótico baseado em texto sobre ser prisioneiro em uma prisão espacial."
 fit_content_height = true
 
 [node name="MarginContainer2" type="MarginContainer" parent="MainHBox/CenterAreaVBox/MainVBox/ScrollContainer/VBoxContainer"]
@@ -255,8 +255,8 @@ margin_right = 726.0
 margin_bottom = 70.0
 custom_fonts/normal_font = SubResource( 5 )
 bbcode_enabled = true
-bbcode_text = "This game contains a lot of adult themes including sexual and fetish content and is meant to be played by adults only"
-text = "This game contains a lot of adult themes including sexual and fetish content and is meant to be played by adults only"
+bbcode_text = "Este jogo contém muitos temas adultos, incluindo conteúdo sexual e fetichista, e é destinado somente a adultos."
+text = "Este jogo contém muitos temas adultos, incluindo conteúdo sexual e fetichista, e é destinado somente a adultos."
 fit_content_height = true
 __meta__ = {
 "_edit_use_anchors_": false
@@ -275,8 +275,8 @@ margin_top = 457.0
 margin_right = 754.0
 margin_bottom = 478.0
 bbcode_enabled = true
-bbcode_text = "[right]Created by Rahi[/right]"
-text = "Created by Rahi"
+bbcode_text = "[right]Criado por Rahi[/right]"
+text = "Criado por Rahi"
 fit_content_height = true
 
 [node name="Spacer2" type="Control" parent="MainHBox/CenterAreaVBox/MainVBox/ScrollContainer/VBoxContainer"]
@@ -298,7 +298,7 @@ rect_min_size = Vector2( 200, 0 )
 unique_name_in_owner = true
 margin_right = 200.0
 margin_bottom = 43.0
-text = "Latest github release: loading"
+text = "Última versão no GitHub: carregando"
 align = 2
 autowrap = true
 
@@ -307,7 +307,7 @@ margin_top = 47.0
 margin_right = 200.0
 margin_bottom = 87.0
 rect_min_size = Vector2( 0, 40 )
-text = "Github Releases"
+text = "Versões no GitHub"
 
 [node name="GridContainer" type="GridContainer" parent="MainHBox/CenterAreaVBox/MainVBox"]
 unique_name_in_owner = true
@@ -323,8 +323,8 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 148.0
 margin_bottom = 26.0
-text = "Resume"
-myTooltipDesc = "Load the latest save and continue playing"
+text = "Continuar"
+myTooltipDesc = "Carregar o último salvamento e continuar jogando"
 myShortcutKey = "1"
 
 [node name="NewGameButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -333,8 +333,8 @@ anchor_bottom = 0.0
 margin_left = 152.0
 margin_right = 300.0
 margin_bottom = 26.0
-text = "New game"
-myTooltipDesc = "Start a new game"
+text = "Novo jogo"
+myTooltipDesc = "Iniciar um novo jogo"
 myShortcutKey = "2"
 
 [node name="LoadGameButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -343,8 +343,8 @@ anchor_bottom = 0.0
 margin_left = 304.0
 margin_right = 452.0
 margin_bottom = 26.0
-text = "Load game"
-myTooltipDesc = "Load a previous game"
+text = "Carregar jogo"
+myTooltipDesc = "Carregar um jogo anterior"
 myShortcutKey = "3"
 
 [node name="OptionsButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -353,8 +353,8 @@ anchor_bottom = 0.0
 margin_left = 456.0
 margin_right = 603.0
 margin_bottom = 26.0
-text = "Options"
-myTooltipDesc = "Open the settings menu"
+text = "Opções"
+myTooltipDesc = "Abrir o menu de configurações"
 myShortcutKey = "4"
 
 [node name="CreditsButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -363,8 +363,8 @@ anchor_bottom = 0.0
 margin_left = 607.0
 margin_right = 754.0
 margin_bottom = 26.0
-text = "Credits"
-myTooltipDesc = "Check the credits"
+text = "Créditos"
+myTooltipDesc = "Ver os créditos"
 myShortcutKey = "5"
 
 [node name="DiscordButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -373,8 +373,8 @@ anchor_bottom = 0.0
 margin_top = 30.0
 margin_right = 148.0
 margin_bottom = 56.0
-text = "Join Discord"
-myTooltipDesc = "Join the game's discord server (18+ only)"
+text = "Entrar no Discord"
+myTooltipDesc = "Entrar no servidor do Discord do jogo (somente 18+)"
 myShortcutKey = "Q"
 
 [node name="SexToysButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -385,7 +385,7 @@ margin_top = 30.0
 margin_right = 300.0
 margin_bottom = 56.0
 text = "Buttplug.IO"
-myTooltipDesc = "Open the sextoy integration menu"
+myTooltipDesc = "Abrir o menu de integração com brinquedos sexuais"
 myShortcutKey = "W"
 
 [node name="DevToolsButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -395,8 +395,8 @@ margin_left = 304.0
 margin_top = 30.0
 margin_right = 452.0
 margin_bottom = 56.0
-text = "DevTools"
-myTooltipDesc = "Open the panel with the tools that are useful for content developers"
+text = "Ferramentas do desenvolvedor"
+myTooltipDesc = "Abrir o painel com ferramentas úteis para desenvolvedores de conteúdo"
 myShortcutKey = "E"
 
 [node name="ChangelogButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -406,8 +406,8 @@ margin_left = 456.0
 margin_top = 30.0
 margin_right = 603.0
 margin_bottom = 56.0
-text = "Changelog"
-myTooltipDesc = "View the project's changelog"
+text = "Histórico de alterações"
+myTooltipDesc = "Ver o histórico de alterações do projeto"
 myShortcutKey = "R"
 
 [node name="ModsButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -418,7 +418,7 @@ margin_top = 30.0
 margin_right = 754.0
 margin_bottom = 56.0
 text = "Mods"
-myTooltipDesc = "See what modules are loaded currently"
+myTooltipDesc = "Ver quais módulos estão carregados"
 myShortcutKey = "T"
 
 [node name="AutoTranslatorButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -428,8 +428,8 @@ anchor_bottom = 0.0
 margin_top = 60.0
 margin_right = 148.0
 margin_bottom = 86.0
-text = "AutoTranslator"
-myTooltipDesc = "Experimental feature that translates scenes on the fly"
+text = "Tradutor automático"
+myTooltipDesc = "Recurso experimental que traduz as cenas em tempo real"
 myShortcutKey = "A"
 
 [node name="DatapackButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -439,8 +439,8 @@ margin_left = 152.0
 margin_top = 60.0
 margin_right = 300.0
 margin_bottom = 86.0
-text = "Datapacks"
-myTooltipDesc = "Manage or create datapacks"
+text = "Pacotes de dados"
+myTooltipDesc = "Gerenciar ou criar pacotes de dados"
 myShortcutKey = "S"
 
 [node name="TroubleshootingButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -450,8 +450,8 @@ margin_left = 304.0
 margin_top = 60.0
 margin_right = 452.0
 margin_bottom = 86.0
-text = "Troubleshooting"
-myTooltipDesc = "Troubleshoot problems with the game"
+text = "Solução de problemas"
+myTooltipDesc = "Solucionar problemas do jogo"
 myShortcutKey = "D"
 
 [node name="QuitButton" parent="MainHBox/CenterAreaVBox/MainVBox/GridContainer" instance=ExtResource( 11 )]
@@ -461,8 +461,8 @@ margin_left = 456.0
 margin_top = 60.0
 margin_right = 603.0
 margin_bottom = 86.0
-text = "Quit"
-myTooltipDesc = "See you space cowboy..."
+text = "Sair"
+myTooltipDesc = "Até mais, cowboy espacial..."
 myShortcutKey = "F"
 
 [node name="DevToolsScreen" type="VBoxContainer" parent="MainHBox/CenterAreaVBox"]
@@ -492,7 +492,7 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 148.0
 margin_bottom = 26.0
-text = "Close"
+text = "Fechar"
 myShortcutKey = "1"
 
 [node name="DevSceneConverter2" parent="MainHBox/CenterAreaVBox/DevToolsScreen/GridContainer" instance=ExtResource( 11 )]
@@ -668,7 +668,7 @@ margin_bottom = 696.0
 unique_name_in_owner = true
 margin_right = 216.0
 margin_bottom = 43.0
-text = "Latest github release: loading"
+text = "Última versão no GitHub: carregando"
 autowrap = true
 
 [node name="GithubReleasesButton" type="Button" parent="MainHBox/Panel/MarginContainer/VBoxContainer"]
@@ -676,7 +676,7 @@ unique_name_in_owner = true
 margin_top = 47.0
 margin_right = 216.0
 margin_bottom = 73.0
-text = "Github Releases"
+text = "Versões no GitHub"
 
 [node name="ScrollContainer" type="ScrollContainer" parent="MainHBox/Panel/MarginContainer/VBoxContainer"]
 margin_top = 77.0
